@@ -1,4 +1,4 @@
-##MongoDB Commands Cheatsheet
+## MongoDB Commands Cheatsheet
 The following is the list of the commands:
 
 Start and stop the MongoDB Database:
